@@ -7,7 +7,7 @@
 	"scripts": {
 		"dev": "nodemon ./server.js",
 		"start": "node ./server.js",
-		"prisma:migrate": "npx prisma migrate deploy"
+		"prisma:migrate": "npx prisma migrate deploy && npx prisma generate"
 	},
 	"keywords": [
 		"workout",
